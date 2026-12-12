@@ -27,7 +27,7 @@
 
 During the first hour and a half, I worked strictly on the design and component placement, searching the entire internet for the specific dimensions that would be suitable for my project. This took a long time, especially since working with just a sheet of paper and a pencil was not very helpful.
 
-I spent the next two and a half hours working in KiCad to create the electrical schematic. I also watched some tutorials online. It wasn't particularly difficult, but it was very tedious, as the library did not contain the specific symbols I needed. At one point, I realized that the symbols in KiCad were not matching the ones I was using
+I spent the next two and a half hours working in KiCad to create the electrical schematic. I also watched some tutorials online. It wasn't particularly difficult, but it was very tedious, as the library did not contain the specific symbols I needed. At one point, I realized that the symbols in KiCad were not matching the ones I was using 
 
 ![1000013731](https://halflife.hackclub-assets.com/sessions/ksX9hopTccFlCIaHXzVm1PZCSGSdh7qw/cfbb90334f999012d3e4038a580b0796282bbef778458c7bfd158c502d33c22e.jpg)
 
@@ -51,7 +51,7 @@ I searched through a ton of tutorials just to figure out some minor things, and 
 
 Not to mention the sketches, which I still haven't figured out how to center properly to make sure everything lines up correctly.
 
-I thought this was going to be quick, BUT APPARENTLY, FREECAD IS NOTHING LIKE KICAD. Why can't I just move parts by pressing the M key? Why does everything have to involve a hundred
+I thought this was going to be quick, BUT APPARENTLY, FREECAD IS NOTHING LIKE KICAD. Why can't I just move parts by pressing the M key? Why does everything have to involve a hundred 
 
 ![1000013782](https://halflife.hackclub-assets.com/sessions/ksX9hopTccFlCIaHXzVm1PZCSGSdh7qw/5b394befbfaa012483487507259c05829d2a98581a2bb20a871a44d46241f73a.jpg)
 
